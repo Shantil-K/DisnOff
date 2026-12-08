@@ -1,0 +1,13 @@
+{
+  "id": "com.disnoff.patcher",
+  "name": "DisnOff",
+  "slug": "disnoff",
+  "version": "0.2.0",
+  "vendor": "disnoff",
+  "description": "Disney+ ad-block patcher (pre-roll, mid-roll & pause ads)",
+  "repo": "https://github.com/Shantil-K/DisnOff",
+  "iconColor": "#040714",
+  "hostsLabel": "pause-ad / ad-decision",
+  "target": { "name": "Disney+", "appIds": ["com.disney.disneyplus-prod", "com.disney.disneyplus", "disneyplus"] },
+  "help": "Scope: disables VOD pre-roll & mid-roll ad cues and suppresses pause ads."
+}

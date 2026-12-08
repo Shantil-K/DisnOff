@@ -1,0 +1,37 @@
+/* DisnOff: Disney+ TV look over the OffCore base theme.
+   Midnight gradient, neutral glassy panels, white focus ring (like the Disney+
+   app), Disney+ blue only as the "on" accent. Chromium 38-safe. */
+body {
+  background: #040714;
+  background-image: -webkit-linear-gradient(top, #1a1d29 0%, #0b0e1a 45%, #040714 100%);
+  background-image: linear-gradient(to bottom, #1a1d29 0%, #0b0e1a 45%, #040714 100%);
+  color: #f9f9f9;
+}
+.rail, .card {
+  background: rgba(255, 255, 255, .035);
+  border-color: rgba(255, 255, 255, .08);
+}
+.card hr { border: 0; border-top: 0.0625rem solid rgba(255, 255, 255, .14); }
+
+.navbtn, .btn {
+  color: #f9f9f9;
+  background: rgba(255, 255, 255, .07);
+  border-color: rgba(255, 255, 255, .10);
+}
+.btn.primary { background: rgba(255, 255, 255, .16); border-color: rgba(255, 255, 255, .22); }
+.btn.danger  { background: rgba(229, 57, 53, .18); border-color: rgba(229, 57, 53, .45); }
+
+.navbtn:focus, .btn:focus, textarea:focus, .switch:focus {
+  background-color: rgba(255, 255, 255, .14);
+  box-shadow: 0 0 0 0.16rem #f9f9f9, 0 0.4rem 1.4rem rgba(0, 0, 0, .55);
+}
+textarea.scrollmode:focus { box-shadow: 0 0 0 0.16rem #0063e5; }
+
+.switch { background: rgba(255, 255, 255, .10); border-color: rgba(255, 255, 255, .16); }
+.switch.on { background: #0063e5; border-color: #3f8bff; }
+.switch.mixed { background: #5a6070; border-color: #767c8c; }
+
+textarea { background: rgba(0, 0, 0, .35); color: #e6e8ee; border-color: rgba(255, 255, 255, .10); }
+
+.popup, .loadCard { background: #13162a; border-color: rgba(255, 255, 255, .12); }
+.spinner { border-color: rgba(255, 255, 255, .15); border-top-color: #f9f9f9; }
