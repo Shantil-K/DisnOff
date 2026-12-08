@@ -57,12 +57,12 @@ Install the `.ipk` using **[Device Manager for webOS](https://github.com/webosbr
 
 1. Launch **DisnOff** from the TV app launcher.
 2. Press **Start Service** (installs the patch and closes Disney+ if it was running).
-3. **Recommended:** Enable **Autostart** – the patch will be automatically re-applied at every boot, which ensures continuous protection after Disney+ app updates.
+3. **Recommended:** Enable **Autostart** – the patch is re-applied at every boot. Autostart runs only at boot: after a Disney+ update, reboot the TV or press **Start Service** again.
 4. **Launch Disney+**.
 
 **Notes:**
 - A **"DisnOff loaded"** toast confirms the patch when Disney+ starts.
-- **Stop Service** removes the user script and restores original configuration.
+- **Stop Service** removes the user script and restores the original configuration. With **Autostart** on, the patch comes back at the next boot: turn Autostart off too to keep it removed.
 - Check the **Details** page log if you encounter any issues.
 
 ---
