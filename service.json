@@ -1,8 +1,8 @@
 {
-  "id": "com.disnoff.patcher",
+  "id": "io.github.shantil-k.disnoff",
   "name": "DisnOff",
   "slug": "disnoff",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "vendor": "disnoff",
   "description": "Disney+ ad-block patcher (pre-roll, mid-roll & pause ads)",
   "repo": "https://github.com/Shantil-K/DisnOff",

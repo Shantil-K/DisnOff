@@ -49,6 +49,10 @@ See [development/NOTES.md](development/NOTES.md) for full technical details.
 
 ## Installation
 
+> **Upgrading from 0.2.0 or older:** the app id changed from `com.disnoff.patcher` to
+> `io.github.shantil-k.disnoff`, so the new version installs as a separate app. Open the new
+> DisnOff once (it takes over the Autostart entry), then uninstall the old one.
+
 Install the `.ipk` using **[Device Manager for webOS](https://github.com/webosbrew/dev-manager-desktop)** or via the Homebrew Channel.
 
 ---
@@ -77,7 +81,7 @@ git clone --recurse-submodules https://github.com/Shantil-K/DisnOff
 cd DisnOff
 node tests/rules.test.js
 npm install -g @webos-tools/cli
-node core/build/build.js            # -> dist/com.disnoff.patcher_<version>_all.ipk + manifest
+node core/build/build.js            # -> dist/io.github.shantil-k.disnoff_<version>_all.ipk + manifest
 ```
 
 ---
